@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-build="ac60fdb7f8e6866f">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -127,6 +127,7 @@ html,body{overscroll-behavior:none}body{height:100dvh}#game-shell{width:min(100v
  .title-logo{width:auto;max-width:76%;max-height:40dvh;margin-top:2dvh;object-fit:contain}.title-sub{font-size:clamp(20px,8dvh,42px)}.title-actions{bottom:12%;left:3%;right:3%;gap:5px}#panel .title-actions button{font-size:clamp(9px,3.5dvh,17px);white-space:normal;min-height:40px;margin:0;padding:4px 2px}.title-footer{padding:3px}
  #touch-pause{right:8px;top:8px}body:has(#game-shell.in-run) #web-fullscreen{left:max(5px,env(safe-area-inset-left));right:auto}
 }
+#web-update{position:fixed;bottom:max(36px,env(safe-area-inset-bottom));right:6px;z-index:35;width:auto;max-width:45vw;min-height:30px;margin:0;padding:4px 8px;font-size:12px;border-width:5px;border-image-width:5px}#web-update[hidden]{display:none}
 </style>
 </head>
 <body>
@@ -137,8 +138,10 @@ html,body{overscroll-behavior:none}body{height:100dvh}#game-shell{width:min(100v
 </div>
 <button id="web-fullscreen" type="button" aria-label="Enter fullscreen" title="Fullscreen">&#x26F6;</button>
 <div id="rotate-device" role="dialog" aria-label="Landscape required"><div class="rotate-card"><svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><rect x="26" y="7" width="28" height="48" rx="5"/><path d="M8 37a31 31 0 0 0 46 30m-8-10 9 10-12 3"/></svg><h1>Rotate your device</h1><p>Monsterpatch Survivors is played in landscape.</p><button id="rotate-fullscreen" type="button">Enter Fullscreen</button><p id="rotate-hint" aria-live="polite"></p></div></div>
-<script src="roster.js"></script>
-<script src="game.js"></script>
-<script src="mobile.js"></script>
+<button id="web-update" type="button" hidden>Update available - Reload</button>
+<script src="roster.js?v=ac60fdb7f8e6866f"></script>
+<script src="game.js?v=ac60fdb7f8e6866f"></script>
+<script src="mobile.js?v=ac60fdb7f8e6866f"></script>
+<script src="updates.js?v=ac60fdb7f8e6866f"></script>
 </body>
 </html>
